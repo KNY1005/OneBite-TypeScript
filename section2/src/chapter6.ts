@@ -17,3 +17,4 @@ unknownVar = () => {};
 if(typeof unknownVar === 'number'){
   num = unknownVar; //에러 안남
 }
+
