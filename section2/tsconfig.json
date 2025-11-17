@@ -8,5 +8,5 @@
     //엄격한 null 검사 비활성화
     "strictNullChecks": false
   },
-  "include": ["src"]
+  "include": ["src", "dist"]
 }
