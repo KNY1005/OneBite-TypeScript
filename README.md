@@ -48,7 +48,8 @@
 │   ├── ...
 │   └── src/
 │        ├── chapter1.ts
-│        └── chapter2.ts
+│        ├── chapter2.ts
+│        └── ...
 ├── section3/   ← 수강 후 생성 예정
 └── ...
 ```
